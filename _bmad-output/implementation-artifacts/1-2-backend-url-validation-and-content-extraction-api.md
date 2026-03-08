@@ -26,13 +26,13 @@ so that only valid, accessible pages are processed.
   - [x] Subtask 1.3: Integrate BeautifulSoup scraper (`backend/app/services/scraper.py`) to fetch and clean page text.
   - [x] Subtask 1.4: Implement caching layer (in‑memory LRU cache) with 5‑minute TTL.
   - [x] Subtask 1.5: Return JSON response `{ "content": "..." }` on success.
-- [ ] Task 2: Add error handling to return proper JSON:API error objects for **400** and **502** cases.
+- [x] Task 2: Add error handling to return proper JSON:API error objects for **400** and **502** cases.
 - [x] Task 3: Write unit tests for the endpoint covering:
   - Valid URL (200 response, content returned).
   - Invalid URL format (400 error).
   - Extraction failure (502 error).
   - Cache hit scenario (second request returns cached result).
-- [ ] Task 4: Update documentation (`docs/api.md`) with endpoint specification and examples.
+- [x] Task 4: Update documentation (`docs/api.md`) with endpoint specification and examples.
 
 ## Dev Notes
 
