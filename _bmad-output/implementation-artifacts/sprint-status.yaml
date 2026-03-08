@@ -43,8 +43,8 @@ development_status:
   epic-1: in-progress
   1-1-url-input-component-with-client-side-validation: done
   1-2-backend-url-validation-and-content-extraction-api: done
-  1-3-end-to-end-url-extraction-flow: backlog
-  epic-1-retrospective: optional
+  1-3-end-to-end-url-extraction-flow: done
+  epic-1-retrospective: done
   epic-2: backlog
   2-1-llm-service-and-prompt-templates-setup: backlog
   2-2-streaming-generate-api-endpoint: backlog
