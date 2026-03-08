@@ -1,0 +1,68 @@
+# generated: 2026-03-08
+# project: teste
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: C:\Users\leoza\dev\teste\_bmad-output\implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created, ready for development
+#   - in-progress: Developer actively working on implementation
+#   - review: Implementation complete, ready for review
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - SM typically creates next story ONLY after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then Dev runs code-review (fresh context, different LLM recommended)
+
+
+generated: 2026-03-08
+project: teste
+project_key: NOKEY
+tracking_system: file-system
+story_location: C:\Users\leoza\dev\teste\_bmad-output\implementation-artifacts
+
+development_status:
+  epic-0: in-progress
+  0-1-project-setup-from-starter-template: in-progress
+  epic-0-retrospective: optional
+  epic-1: in-progress
+  1-1-url-input-component-with-client-side-validation: in-progress
+  1-2-backend-url-validation-and-content-extraction-api: backlog
+  1-3-end-to-end-url-extraction-flow: backlog
+  epic-1-retrospective: optional
+  epic-2: backlog
+  2-1-llm-service-and-prompt-templates-setup: backlog
+  2-2-streaming-generate-api-endpoint: backlog
+  2-3-frontend-streaming-posts-display: backlog
+  epic-2-retrospective: optional
+  epic-3: backlog
+  3-1-session-management-for-conversation-context: backlog
+  3-2-streaming-chat-api-endpoint-with-intent-detection: backlog
+  3-3-frontend-chat-interface-with-streaming: backlog
+  3-4-intent-detection-ui-and-refinement-trigger: backlog
+  epic-3-retrospective: optional
+  epic-4: backlog
+  4-1-summary-and-posts-display-layout: backlog
+  4-2-post-card-component-with-copy-button: backlog
+  4-3-posts-state-management-and-updates: backlog
+  epic-4-retrospective: optional
+  epic-5: backlog
+  5-1-loading-states-and-skeleton-ui: backlog
+  5-2-error-handling-with-actionable-messages: backlog
+  5-3-success-feedback-and-confirmation: backlog
+  epic-5-retrospective: optional
