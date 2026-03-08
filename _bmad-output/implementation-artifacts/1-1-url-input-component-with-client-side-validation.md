@@ -1,6 +1,6 @@
 # Story 1.1: URL Input Component with Client Side Validation
 
-Status: in-progress
+Status: review
 
 <!-- Note: Validation is optional. Run validate-create-story for quality check before dev-story. -->
 
@@ -62,3 +62,13 @@ so that users receive immediate feedback on malformed URLs.
 ## File List
 
 - `_bmad-output/implementation-artifacts/1-1-url-input-component-with-client-side-validation.md`
+- `frontend/package.json`
+- `frontend/tsconfig.json`
+- `frontend/vite.config.ts`
+- `frontend/tailwind.config.js`
+- `frontend/postcss.config.js`
+- `frontend/index.html`
+- `frontend/src/main.tsx`
+- `frontend/src/App.tsx`
+- `frontend/src/components/url/UrlInput.tsx`
+- `frontend/src/components/url/UrlInput.test.tsx`
