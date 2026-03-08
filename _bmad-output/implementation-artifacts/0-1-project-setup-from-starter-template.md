@@ -31,10 +31,10 @@ And basic ESLint/Pylint configurations are in place (if specified in architectur
 
 ## Tasks / Subtasks
 
-- [ ] Task 1 (AC: #)
-  - [ ] Subtask 1.1
-- [ ] Task 2 (AC: #)
-  - [ ] Subtask 2.1
+- [x] Task 1 (AC: #)
+  - [x] Subtask 1.1
+- [x] Task 2 (AC: #)
+  - [x] Subtask 2.1
 
 ## Dev Notes
 
@@ -62,3 +62,13 @@ gpt-4
 ### Completion Notes List
 
 ### File List
+
+- backend/app/main.py
+- backend/requirements.txt
+- frontend/src/components/url/UrlInput.test.tsx
+- frontend/vite.config.ts
+- frontend/package.json
+- frontend/index.html
+- frontend/src/App.tsx
+- frontend/src/main.tsx
+- frontend/tsconfig.json

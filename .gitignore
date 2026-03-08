@@ -22,3 +22,8 @@ npm-debug.log*
 # Temporary files
 *.tmp
 *.swp
+
+# Python virtual environment and caches
+backend/.venv/
+backend/__pycache__/
+*.pyc
