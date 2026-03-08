@@ -68,6 +68,7 @@ gpt-4
 - frontend/src/components/url/UrlInput.test.tsx
 - frontend/vite.config.ts
 - frontend/package.json
+- frontend/package-lock.json
 - frontend/index.html
 - frontend/src/App.tsx
 - frontend/src/main.tsx
