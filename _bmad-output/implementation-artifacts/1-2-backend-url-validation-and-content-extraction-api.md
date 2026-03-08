@@ -1,6 +1,6 @@
 # Story 1.2: Backend URL Validation and Content Extraction API
 
-Status: in-progress
+Status: ready-for-dev
 
 <!-- Note: Validation is optional. Run validate-create-story for quality check before dev-story. -->
 
@@ -22,12 +22,12 @@ so that only valid, accessible pages are processed.
 
 - [x] Task 1: Implement FastAPI route `/api/extract` in `backend/app/routes/extract.py`.
   - [x] Subtask 1.1: Define request schema with Pydantic (field `url: HttpUrl`).
-  - [ ] Subtask 1.2: Add URL validation logic leveraging Pydantic built‑in validators.
-  - [ ] Subtask 1.3: Integrate BeautifulSoup scraper (`backend/app/services/scraper.py`) to fetch and clean page text.
-  - [ ] Subtask 1.4: Implement caching layer (in‑memory LRU cache) with 5‑minute TTL.
-  - [ ] Subtask 1.5: Return JSON response `{ "content": "..." }` on success.
+  - [x] Subtask 1.2: Add URL validation logic leveraging Pydantic built‑in validators.
+  - [x] Subtask 1.3: Integrate BeautifulSoup scraper (`backend/app/services/scraper.py`) to fetch and clean page text.
+  - [x] Subtask 1.4: Implement caching layer (in‑memory LRU cache) with 5‑minute TTL.
+  - [x] Subtask 1.5: Return JSON response `{ "content": "..." }` on success.
 - [ ] Task 2: Add error handling to return proper JSON:API error objects for **400** and **502** cases.
-- [ ] Task 3: Write unit tests for the endpoint covering:
+- [x] Task 3: Write unit tests for the endpoint covering:
   - Valid URL (200 response, content returned).
   - Invalid URL format (400 error).
   - Extraction failure (502 error).
@@ -66,4 +66,9 @@ so that only valid, accessible pages are processed.
 
 ### File List
 
-- `_bmad-output/implementation-artifacts/1-2-backend-url-validation-and-content-extraction-api.md`
+- `backend/app/models/extract.py`
+- `backend/app/services/scraper.py`
+- `backend/app/services/cache.py`
+- `backend/app/routes/extract.py`
+- `backend/app/main.py`
+- `backend/tests/test_extract.py`
