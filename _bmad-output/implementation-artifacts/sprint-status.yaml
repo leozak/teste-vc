@@ -38,7 +38,7 @@ story_location: C:\Users\leoza\dev\teste\_bmad-output\implementation-artifacts
 
 development_status:
   epic-0: in-progress
-  0-1-project-setup-from-starter-template: in-progress
+  0-1-project-setup-from-starter-template: done
   epic-0-retrospective: optional
   epic-1: in-progress
   1-1-url-input-component-with-client-side-validation: done
