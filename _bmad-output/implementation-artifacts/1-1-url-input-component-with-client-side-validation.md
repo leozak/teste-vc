@@ -1,6 +1,6 @@
 # Story 1.1: URL Input Component with Client Side Validation
 
-Status: review
+Status: done
 
 <!-- Note: Validation is optional. Run validate-create-story for quality check before dev-story. -->
 
@@ -62,6 +62,7 @@ so that users receive immediate feedback on malformed URLs.
 ## File List
 
 - `_bmad-output/implementation-artifacts/1-1-url-input-component-with-client-side-validation.md`
+- `.gitignore`
 - `frontend/package.json`
 - `frontend/tsconfig.json`
 - `frontend/vite.config.ts`
