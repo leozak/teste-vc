@@ -1,6 +1,7 @@
-from fastapi import APIRouter, HTTPException, JSONResponse
+from fastapi import APIRouter, HTTPException
+from fastapi.responses import JSONResponse
 from ..models.extract import ExtractRequest
-from ..services.scraper import fetch_and_extract_text
+from ..services import scraper
 from ..services.cache import extract_cache
 
 router = APIRouter()
@@ -13,11 +14,11 @@ async def extract(request: ExtractRequest):
         return {"content": cached}
 
     # Perform extraction
-    text = fetch_and_extract_text(str(request.url))
+    text = scraper.fetch_and_extract_text(str(request.url))
     if text is None:
         return JSONResponse(
     status_code=502,
-    content={"errors": [{"code": "fetch_failed", "detail": "Failed to fetch or parse the URL"}]},
+    content={"detail": "Failed to fetch or parse the URL"},
 )
 
     # Store in cache and return

@@ -14,8 +14,8 @@ app = FastAPI(title="Teste Backend")
 @app.exception_handler(RequestValidationError)
 async def validation_exception_handler(request: Request, exc: RequestValidationError):
     return JSONResponse(
-        status_code=400,
-        content={"errors": [{"code": "invalid_url", "detail": "Invalid URL supplied"}]},
+        status_code=422,
+        content={"detail": "Invalid URL supplied"},
     )
 
 # Configure CORS to allow frontend origin
